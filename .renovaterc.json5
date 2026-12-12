@@ -63,6 +63,15 @@
       semanticCommitType: "fix"
     },
     {
+      // rand is an internal implementation detail of alderkit-token (no rand types in its
+      // public API), so a rand major bump isn't breaking for us and should release as a patch.
+      // Remove this rule if rand types ever become part of the public API.
+      description: "rand major updates are non-breaking for alderkit-token",
+      matchPackageNames: ["rand"],
+      matchUpdateTypes: ["major"],
+      semanticCommitType: "fix"
+    },
+    {
       description: "Dioxus Group",
       matchDatasources: ["cargo"],
       groupName: "Dioxus",
