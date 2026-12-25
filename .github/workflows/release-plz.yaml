@@ -17,7 +17,7 @@ jobs:
     # One run at a time; a burst of pushes collapses into a single pending run
     concurrency:
       group: release-plz-pr-${{ github.ref }}
-      cancel-in-progress: false
+      cancel-in-progress: true
     steps:
       - name: Load Secrets
         id: load-secrets
