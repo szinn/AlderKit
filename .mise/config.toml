@@ -34,7 +34,7 @@ depends = ["fmt", "lint"]
 
 [tasks.component-tests]
 description = "Run component tests"
-run = "cargo nextest run --workspace --all-features --exclude integration-tests"
+run = "cargo nextest run --workspace --all-features"
 
 [tasks.doc-tests]
 description = "Run document tests"
